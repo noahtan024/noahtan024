@@ -13,3 +13,32 @@ Fun Fact: <br>
 🌍 Based in: Malaysia <br>
 ✉️ Contact: noahtan024@gmail.com <br>
 🧠 Currently exploring: Agentic AI systems, Advanced System Architecture <br>
+
+
+
+### 🤖 AI / ML & Data Science
+
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" /><br/>
+      <b>NumPy</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" /><br/>
+      <b>Pandas</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn" /><br/>
+      <b>Scikit-learn</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="TensorFlow" /><br/>
+      <b>TensorFlow</b>
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" /><br/>
+      <b>Matplotlib</b>
+    </td>
+  </tr>
+</table>
